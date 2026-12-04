@@ -33,12 +33,8 @@ private fun solve(line: String): Int {
             // a == ?
             // a == a
             if (prefix[i % pr] == '?') {
-                if (line[i] == '?') continue
-                prefix[i % pr] = line[i]
-                continue
-            } else if (line[i] == '?') {
-                continue
-            } else if (line[i] != prefix[i % pr]) {
+                if (line[i] != '?') prefix[i % pr] = line[i]
+            } else if (line[i] != prefix[i % pr] && line[i] != '?') {
                 continue@loop
             }
         }
