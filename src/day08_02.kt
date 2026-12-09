@@ -2,17 +2,6 @@ import java.math.BigInteger
 
 
 fun main() {
-    """
-        Seed: tgvndjps
-        Password start: 1404
-        Password length: 16
-    """
-    """
-        Seed: abcde
-        Password start: 60
-        Password length: 8
-    """
-
     val start = 1404L + 100000000000000L
     val length = 16L
 
